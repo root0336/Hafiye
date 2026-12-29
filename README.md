@@ -22,18 +22,6 @@ Inspired by the historical concept of the *Hafiye* — a network established for
 
 **The vision:** To put a global awareness and geographical intelligence platform in the palm of your hand.
 
-# Hafiye
-
-![Screen 1](assets/Hafiye1.jpeg)
-![Screen 1](assets/Hafiye2.jpeg)
-![Screen 1](assets/Hafiye3.jpeg)
-![Screen 1](assets/Hafiye4.jpeg)
-![Screen 1](assets/Hafiye5.jpeg)
-![Screen 1](assets/Hafiye7.jpeg)
-![Screen 1](assets/Hafiye8.jpeg)
-![Screen 1](assets/Hafiye9.jpeg)
-![Screen 1](assets/Hafiye10.jpeg)
-
 
 ## Tech Stack & Dependencies
 
