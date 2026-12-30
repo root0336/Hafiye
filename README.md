@@ -1,14 +1,18 @@
 # hafiye
 
-![Screen 1](assets/Hafiye1.jpeg)
-![Screen 1](assets/Hafiye2.jpeg)
-![Screen 1](assets/Hafiye3.jpeg)
-![Screen 1](assets/Hafiye4.jpeg)
-![Screen 1](assets/Hafiye5.jpeg)
-![Screen 1](assets/Hafiye7.jpeg)
-![Screen 1](assets/Hafiye8.jpeg)
-![Screen 1](assets/Hafiye9.jpeg)
-![Screen 1](assets/Hafiye10.jpeg)
+![Screen 1](assets/Hafiyenew1(1).jpeg)
+![Screen 1](assets/Hafiyenew1.jpeg)
+![Screen 1](assets/Hafiyenew2(2).jpeg)
+![Screen 1](assets/Hafiyenew2.jpeg)
+![Screen 1](assets/Hafiyenew3(3).jpeg)
+![Screen 1](assets/Hafiyenew3.jpeg)
+![Screen 1](assets/Hafiyenew4(4).jpeg)
+![Screen 1](assets/Hafiyenew4.jpeg)
+![Screen 1](assets/Hafiyenew5.jpeg)
+![Screen 1](assets/Hafiyenew6.jpeg)
+![Screen 1](assets/Hafiyenew7.jpeg)
+![Screen 1](assets/Hafiyenew8.jpeg)
+![Screen 1](assets/Hafiyenew9.jpeg)
 
 # Hafiye — A Global Awareness Platform
 
